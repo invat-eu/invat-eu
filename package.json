@@ -26,8 +26,8 @@
   "scripts": {
     "deploy": "gatsby clean && gatsby build && node deploy",
     "develop": "gatsby develop",
-    "start": "gatsby develop",
-    "build": "npm run clean && gatsby build",
+    "start": "node init && gatsby develop",
+    "build": "node init && npm run clean && gatsby build",
     "serve": "gatsby serve",
     "clean": "rimraf .cache public",
     "format": "prettier --write '**/*.js'",
